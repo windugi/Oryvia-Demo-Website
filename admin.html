@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Oryvia (Demo)</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>ORYVIA ADMIN</h1>
+    <nav><a href="index.html">Shop</a></nav>
+  </header>
+
+  <main>
+    <p class="note">This is a UI simulation. In the live version, data is stored in a database and protected by login.</p>
+
+    <form id="admin-form" class="card">
+      <label>Product name <input type="text" id="p-name" required></label>
+      <label>Category
+        <select id="p-cat">
+          <option value="lens">Lens</option>
+          <option value="frame">Frame</option>
+        </select>
+      </label>
+      <label>Base price <input type="number" id="p-price" required></label>
+      <label>Lens options (comma-separated, format: label:price)
+        <input type="text" id="p-options" placeholder="Single Vision:2000, Progressive:4500">
+      </label>
+      <button type="submit">Add (demo)</button>
+    </form>
+
+    <div id="admin-list"></div>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
